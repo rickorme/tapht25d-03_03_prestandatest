@@ -1,0 +1,29 @@
+[project]
+name = "TAPHT25D-prestandatest"
+version = "0.1.0"
+description = "Performance and unit testing exercises"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pytest",
+    "pytest-benchmark",
+    "matplotlib"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Register markers
+markers = [
+    "unit: ",
+    "performance: ",
+    "insertion: ",
+    "merge: "
+]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = [
+    "-v",
+    "--strict-markers",
+]
+pythonpath = ["."]
