@@ -1,4 +1,9 @@
 def merge_sort(lst):
+    '''
+    Sorts a list using the merge sort algorithm.
+    Time complexity: O(n log n) - The list is divided into halves log n times, and each merge operation takes O(n) time.
+    '''
+
     if len(lst) <= 1:
         return lst
 

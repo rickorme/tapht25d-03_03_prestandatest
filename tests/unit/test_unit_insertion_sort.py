@@ -1,6 +1,6 @@
 import pytest
 
-from src.sorting.insertion_sort import insertion_sort, generate_list
+from src.algorithms.insertion_sort import insertion_sort, generate_list
 
 @pytest.mark.unit
 @pytest.mark.insertion

@@ -1,11 +1,11 @@
 import pytest
 
-from src.sorting.insertion_sort import insertion_sort, generate_list
+from src.algorithms.insertion_sort import insertion_sort, generate_list
 
 
 @pytest.mark.performance
 @pytest.mark.insertion
-@pytest.mark.parametrize("size", [500, 1000, 2000, 2200, 2400, 2600, 2800, 3000, 4000, 5000])
+@pytest.mark.parametrize("size", [500, 1000, 2000, 3000, 4000, 5000, 10000, 20000, 30000, 40000, 50000])
 def test_insertion_sort_perf(benchmark, size):
     ''' 
     Run the benchmark test for all sizes specified in the parameterize decorator.

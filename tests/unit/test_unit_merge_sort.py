@@ -1,7 +1,7 @@
 import pytest
 
-from src.sorting.merge_sort import merge_sort, merge
-from src.sorting.insertion_sort import generate_list
+from src.algorithms.merge_sort import merge_sort, merge
+from src.algorithms.insertion_sort import generate_list
 
 @pytest.mark.unit
 @pytest.mark.merge
